@@ -13,7 +13,7 @@ def summarise(text: str) -> str:
     client = OpenAI()
 
     response = client.chat.completions.create(
-        model="gpt-5.2-chat-latest",
+        model="gpt-5.6-sol",
         messages=[{"role": "user", "content": f"Summarise:\n\n{text}"}],
         max_tokens=512,
     )

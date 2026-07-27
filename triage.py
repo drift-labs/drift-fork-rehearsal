@@ -17,7 +17,7 @@ def triage(messages: list[str]) -> str:
     joined = "\n".join(f"- {m}" for m in messages)
 
     reply = client.messages.create(
-        model="claude-opus-4-1-20250805",
+        model="claude-opus-4-8",
         max_tokens=1024,
         messages=[{
             "role": "user",
