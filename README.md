@@ -13,3 +13,9 @@ fork.
 `triage.py` calls the Anthropic SDK with a model identifier the provider has
 published a retirement date for. That retirement is real, taken from drift's own
 change store, not fabricated.
+
+## Running
+
+```
+python triage.py < messages.txt
+```
